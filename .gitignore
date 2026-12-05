@@ -1,3 +1,6 @@
 .DS_Store
 Thumbs.db
 *.swp
+
+# Note personali, da non pubblicare sul sito
+TODO.md
