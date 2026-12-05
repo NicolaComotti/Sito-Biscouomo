@@ -5,9 +5,42 @@ footer {
     padding: 1.5rem 0;
 }
 
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+    .social-icons {
+        justify-content: flex-end;
+    }
+}
+
 .social-icons a {
     color: var(--gold-color);
     font-size: 1.5rem;
-    margin: 0 15px;
     transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Credito autore sito: discreto */
+.site-credit {
+    margin: 0.5rem 0 0;
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+.site-credit a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.site-credit a:hover {
+    text-decoration: underline;
 }

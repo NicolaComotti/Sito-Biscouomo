@@ -1,36 +1,3 @@
-/* Info Banner */
-.subscription-info {
-    background: linear-gradient(135deg, var(--gold-color), #f39c12);
-    color: white;
-    padding: 15px 25px;
-    border-radius: 15px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 15px;
-    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
-}
-
-.subscription-info i {
-    font-size: 2.2rem;
-    opacity: 0.9;
-}
-
-.subscription-info div {
-    display: flex;
-    flex-direction: column;
-    gap: 3px;
-}
-
-.subscription-info div>strong {
-    font-size: 1.2rem;
-}
-
-.subscription-info span {
-    font-size: 0.9rem;
-    opacity: 0.95;
-}
-
 /* Card */
 .container-prezzi {
     justify-content: center;
@@ -153,20 +120,6 @@
     gap: 10px;
 }
 
-/* .price-item:hover {
-    background: #e9ecef;
-} */
-
-.price-item.abbonamento {
-    background: rgba(0, 108, 186, 0.05);
-    border: 1px solid rgba(0, 108, 186, 0.2);
-}
-
-.price-item.gold-bg {
-    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(243, 156, 18, 0.1));
-    border: 1px solid rgba(212, 175, 55, 0.3);
-}
-
 .price-item.single-service {
     justify-content: center;
     flex-direction: column;
@@ -179,34 +132,6 @@
     font-weight: 500;
 }
 
-.badge-small {
-    padding: 3px 10px;
-    border-radius: 10px;
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    color: white;
-}
-
-.badge-small.singolo {
-    background: #6c757d;
-}
-
-.badge-small.base {
-    background: var(--primary-color);
-}
-
-.badge-small.gold {
-    background: var(--gold-color);
-}
-
-.old-price-small {
-    font-size: 0.85rem;
-    color: #dc3545;
-    text-decoration: line-through;
-    opacity: 0.7;
-}
-
 .price {
     font-size: 1.4rem;
     font-weight: 700;
@@ -216,15 +141,6 @@
 
 .price.large {
     font-size: 1.8rem;
-}
-
-.sconto {
-    background: #28a745;
-    color: white;
-    padding: 3px 8px;
-    border-radius: 8px;
-    font-size: 0.75rem;
-    font-weight: 600;
 }
 
 /* Corso */
@@ -307,11 +223,6 @@
 @media (max-width: 768px) {
     .pricing-card-compact {
         padding: 15px;
-    }
-
-    .subscription-info {
-        justify-content: flex-start;
-        gap: 25px;
     }
 
     .card-header-compact h5 {

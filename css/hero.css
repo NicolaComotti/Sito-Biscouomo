@@ -1,7 +1,7 @@
 .hero {
     height: 100vh;
     background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(0, 108, 186, 0.8)),
-        url('../images/Negozio3.jpg') center/cover;
+        url('../images/negozio-panoramica.jpg') center/cover;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -9,6 +9,14 @@
     color: white;
     position: relative;
     overflow: hidden;
+}
+
+/* Schermi verticali (smartphone, tablet in verticale): foto verticale */
+@media (orientation: portrait) {
+    .hero {
+        background: linear-gradient(135deg, rgba(26, 26, 26, 0.8), rgba(0, 108, 186, 0.8)),
+            url('../images/negozio-salone.jpg') center/cover;
+    }
 }
 
 .hero::before {
